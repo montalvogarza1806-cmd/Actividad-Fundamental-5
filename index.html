@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Actividad Fundamental 5</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background:#f4f6f9;
+    color:#222;
+    line-height:1.6;
+}
+
+/* ENCABEZADO */
+
+header{
+    background:#1f5c53;
+    color:white;
+    text-align:center;
+    padding:40px 20px;
+}
+
+header h1{
+    font-size:45px;
+    letter-spacing:1px;
+}
+
+/* DATOS */
+
+.datos{
+    background:white;
+    width:90%;
+    max-width:1100px;
+    margin:30px auto;
+    padding:25px;
+    border-radius:12px;
+    box-shadow:0 2px 8px rgba(0,0,0,0.15);
+}
+
+.datos p{
+    margin:10px 0;
+    font-size:18px;
+}
+
+/* TITULOS */
+
+.titulo{
+    width:90%;
+    max-width:1100px;
+    margin:30px auto 15px;
+    font-size:30px;
+    color:#1f5c47;
+    font-weight:bold;
+}
+
+/* IMAGENES */
+
+.imagen-contenedor{
+    width:90%;
+    max-width:1100px;
+    margin:auto;
+    background:white;
+    padding:20px;
+    border-radius:12px;
+    box-shadow:0 2px 8px rgba(0,0,0,0.15);
+}
+
+.imagen-contenedor img{
+    width:100%;
+    border-radius:10px;
+}
+
+/* MATERIAS */
+
+.materias{
+    width:90%;
+    max-width:1100px;
+    margin:40px auto;
+}
+
+.card{
+    background:white;
+    margin-bottom:25px;
+    border-radius:12px;
+    overflow:hidden;
+    box-shadow:0 2px 8px rgba(0,0,0,0.15);
+}
+
+.card button{
+    width:100%;
+    background:#29775d;
+    color:white;
+    border:none;
+    padding:18px;
+    font-size:20px;
+    text-align:left;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.card button:hover{
+    background:#1f5c3e;
+}
+
+.contenido{
+    display:none;
+    padding:25px;
+    background:white;
+    color:#222;
+}
+
+.contenido img{
+    width:250px;
+    margin-top:15px;
+    border-radius:8px;
+}
+
+.contenido p{
+    margin:8px 0;
+}
+
+.contenido ul{
+    margin-top:10px;
+    margin-left:20px;
+}
+
+footer{
+    text-align:center;
+    padding:25px;
+    background:#1f5c39;
+    color:white;
+    margin-top:40px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Actividad Fundamental 5</h1>
+</header>
+
+<section class="datos">
+
+    <p><strong>Periodo:</strong> Enero – Junio 2026</p>
+    <p><strong>Alumno:</strong> Daniela Montalvo Garza</p>
+    <p><strong>Matrícula:</strong> 2177681</p>
+    <p><strong>Carrera:</strong> Ing. Administrador De Sistemas</p>
+    <p><strong>Plan de Estudios:</strong> 401</p>
+
+</section>
+
+<div class="titulo">Horario</div>
+
+<section class="imagen-contenedor">
+    <img src="horario.png" alt="Horario">
+</section>
+
+<div class="titulo">Nomenclatura de Materias</div>
+
+<section class="imagen-contenedor">
+    <img src="nomenclatura.png" alt="Nomenclatura">
+</section>
+
+<section class="materias">
+
+<!-- PROGRAMACION WEB -->
+
+<div class="card">
+
+<button onclick="mostrar('m1')">
+Programación Web (Clase Ordinaria)
+</button>
+
+<div class="contenido" id="m1">
+
+<p><strong>Instructora:</strong> Lilia Lizhet Santos López</p>
+<p><strong>Frecuencia:</strong> Lunes, Miércoles y Viernes</p>
+<p><strong>Hora:</strong> N4 (7:15 - 8:00)</p>
+<p><strong>Grupo:</strong> 006</p>
+<p><strong>Salón:</strong> 4204</p>
+
+<p><strong>Libro:</strong> Internet y World Wide Web CÓMO PROGRAMAR Quinta Edición.</p>
+
+<img src="programacionweb.jpg">
+
+<p><strong>Actividades:</strong></p>
+
+<ul>
+<li>AF1. Examen Medio Curso</li>
+<li>AF2. EXORD XML INDEX</li>
+<li>AF3. PIA</li>
+<li>AF4. 10 Reportes</li>
+<li>AF5. Página Web SIASE</li>
+<li>AF6. Página Web Empresas</li>
+<li>AF7. XML Equipo</li>
+</ul>
+
+</div>
+
+</div>
+
+<!-- PROGRAMACION WEB LAB -->
+
+<div class="card">
+
+<button onclick="mostrar('m2')">
+Programación Web (Laboratorio)
+</button>
+
+<div class="contenido" id="m2">
+
+<p><strong>Instructora:</strong> Laura Patricia del Bosque Vega</p>
+<p><strong>Frecuencia:</strong> Jueves</p>
+<p><strong>Hora:</strong> V6 (4:10 - 5:00)</p>
+<p><strong>Brigada:</strong> 436</p>
+<p><strong>Salón:</strong> 4104</p>
+
+<p><strong>Libro:</strong> Internet y World Wide Web CÓMO PROGRAMAR Quinta Edición.</p>
+
+<img src="programacionweb.jpg">
+
+<p><strong>Actividades:</strong></p>
+
+<ul>
+<li>AF1. Introducción</li>
+<li>AF2. HTML/CSS</li>
+<li>AF3. JavaScript</li>
+<li>AF4. XML</li>
+</ul>
+
+</div>
+
+</div>
+
+<!-- SISTEMAS -->
+
+<div class="card">
+
+<button onclick="mostrar('m3')">
+Sistemas de Información
+</button>
+
+<div class="contenido" id="m3">
+
+<p><strong>Instructor:</strong> Carlos Alberto Exena Cantú</p>
+<p><strong>Frecuencia:</strong> No Escolarizada</p>
+<p><strong>Grupo:</strong> 007</p>
+
+<p><strong>Libro:</strong> Sistemas de Información Gerencial.</p>
+
+<img src="sistemas.jpg">
+
+<p><strong>Actividades:</strong></p>
+
+<ul>
+<li>Capítulo 1. Conceptos Fundamentales</li>
+<li>Capítulo 2. Tecnologías de Información</li>
+<li>Capítulo 3. Aplicaciones de Sistemas</li>
+<li>Capítulo 4. Conceptos de Software</li>
+<li>PIA Proyecto Final</li>
+</ul>
+
+</div>
+
+</div>
+
+<!-- ORGANIZACION -->
+
+<div class="card">
+
+<button onclick="mostrar('m4')">
+Organización Empresarial
+</button>
+
+<div class="contenido" id="m4">
+
+<p><strong>Instructor:</strong> Julio Alfonso Martínez Escamilla</p>
+<p><strong>Frecuencia:</strong> Lunes, Miércoles y Viernes</p>
+<p><strong>Hora:</strong> N1 (5:00 - 5:45)</p>
+<p><strong>Grupo:</strong> 009</p>
+<p><strong>Salón:</strong> 4109</p>
+
+<p><strong>Libro:</strong></p>
+
+<img src="organizacion.jpg">
+
+<p><strong>Actividades:</strong></p>
+
+<ul>
+    <li>Tarea 1. Introducción, la naturaleza y tipos de organización</li>
+    <li>Tarea 2. Estructura Irganizacional, Formalización y Complejidad</li>
+    <li>Toma de Decisiones Centralizadas y Descentralizadas</li>
+    <li>Examen Medio Curso</li>
+    <li>Examen Ordinario</li>
+    <li>Producto Integrador de Aprendizaje</li>
+</ul>
+
+</div>
+
+</div>
+
+<!-- REDES -->
+
+<div class="card">
+
+<button onclick="mostrar('m5')">
+Redes Computacionales (Clase Ordinaria)
+</button>
+
+<div class="contenido" id="m5">
+
+<p><strong>Instructor:</strong> Samuel Agustín Rivera Salazar</p>
+<p><strong>Grupo:</strong> 008</p>
+<p><strong>Frecuencia:</strong> Lunes, Miércoles y Viernes</p>
+<p><strong>Hora:</strong> N3 (6:30 - 7:15)</p>
+<p><strong>Salón:</strong> 4213</p>
+
+<p><strong>Libro:</strong></p>
+
+<img src="redes.jpg">
+
+<p><strong>Actividades:</strong></p>
+
+<ul>
+<li>Examen de Redes Disponibles y Confiables</li>
+<li>Examen de Redes Redundantes</li>
+<li>Examen VLAN</li>
+<li>Examen Seguridad L2 y WLAN</li>
+</ul>
+
+</div>
+
+</div>
+
+<!-- ADMINISTRACION -->
+
+<div class="card">
+
+<button onclick="mostrar('m6')">
+Administración de Proyectos de Software
+</button>
+
+<div class="contenido" id="m6">
+
+<p><strong>Instructora:</strong> Leticia Amalia Neira Tovar</p>
+<p><strong>Frecuencia:</strong> Lunes, Miércoles y Viernes</p>
+<p><strong>Hora:</strong> N5 (8:00 - 8:45)</p>
+<p><strong>Salón:</strong> 9105</p>
+<p><strong>Grupo:</strong>008</p>
+
+<p><strong>Libro:</strong></p>
+
+<img src="pmbok.jpg">
+
+<p><strong>Actividades:</strong></p>
+
+<ul>
+<li>Etapa 1: 
+1.1Actividad 1  
+1.2Actividad 2
+1.3Actividad 3
+1.4Actividad 4
+1.5Actividad 5</li>
+
+<li>Etapa 2: Etapa 2 Métodos de Trabajo 
+2.1Actividad 5 
+2.2Actividad 6 
+2.3Actividad 7 </li>
+
+<li>Etapa 3 Iniciación del Proyecto 
+3.1Actividad 8</li>
+
+<li>Etapa 4: Etapa 4 Planificación del Proyecto 
+4.1ACtividad 9 , 
+4.2Medio curso evaluación</li>
+
+<li>Etapa 5: Etapa 5 Diseño 
+5.1Actividad 10 
+Etapa 6: Etapa 6 Desarrollo y Control 
+6.1Entrega de producto funcional con plan de pruebas , caso de uso y plan de riesgo.Pmbok</li>
+
+<li>Etapa 7: Etapa 7 Cierre del Proyecto 
+7.1Documento del plan de cierre.
+7.2Reporte de software para llevar el control de proyecto en SCRUM y software para administrar proyectos en método PMI.</li>
+
+<li>Etapa 8: Fase: Presentación Formal y Divulgación 
+8.1Demostrar project SCRUM 
+8.2Examen ordinario</li>
+
+<li>Integrador de Aprendizaje</li>
+
+</ul>
+
+</div>
+
+</div>
+
+<!-- DISEÑO -->
+
+<div class="card">
+
+<button onclick="mostrar('m7')">
+Diseño y Especificación de Software
+</button>
+
+<div class="contenido" id="m7">
+
+<p><strong>Instructor:</strong> Jorge Alejandro Lozano González</p>
+<p><strong>Frecuencia:</strong> Lunes, Miércoles y Viernes</p>
+<p><strong>Hora:</strong> N4-N6 (7:15 - 9:30)</p>
+<p><strong>Salón:</strong> 3206</p>
+<p><strong>Grupo:</strong> 008</p>
+
+<p><strong>Libro:</strong></p>
+
+<img src="diseno.jpg">
+
+<p><strong>Actividades:</strong></p>
+
+<ul>
+<li>AF1. Reporte de pantallas</li>
+<li>AF2. Base de datos</li>
+<li>AF3. Implementación del sistema</li>
+<li>AF4. Manual de Usuario</li>
+</ul>
+
+</div>
+
+</div>
+
+<!-- CONTEXTO -->
+
+<div class="card">
+
+<button onclick="mostrar('m8')">
+Contexto Social de la Profesión
+</button>
+
+<div class="contenido" id="m8">
+
+<p><strong>Instructora:</strong> Aracely Silva Garza</p>
+<p><strong>Frecuencia:</strong> No Escolarizada</p>
+<p><strong>Grupo:</strong> 042</p>
+
+<p><strong>Libro:</strong></p>
+
+<img src="contexto.jpg">
+
+<p><strong>Actividades:</strong></p>
+
+<ul>
+<li>AF1. Evaluación Medio Curso</li>
+<li>AF2. Evaluación Ordinaria</li>
+<li>AF3. PIA</li>
+<li>AF5. Línea del Tiempo</li>
+</ul>
+
+</div>
+
+</div>
+
+<!-- REDES -->
+
+<div class="card"
+
+<button onclick="mostrar('m9')">
+Redes Computacionales (Laboratorio)
+</button>
+
+<div class="contenido" id="m9">
+
+<p><strong>Instructor:</strong> Luis Esteban Vega Gómez</p>
+<p><strong>Frecuencia:</strong> Jueves</p>
+<p><strong>Hora:</strong> N3 (6:30 - 7:15)</p>
+<p><strong>Salón:</strong> 4111</p>
+<p><strong>Brigada:</strong>408</p>
+
+<p><strong>Actividades:</strong></p>
+<ul>
+    <li>1.1.7 Práctica de laboratorio: configuración básica de un switch Topología</li>
+    <li>3.4.6 Práctica de laboratorio: Configuración de VLAN y enlaces troncales</li>
+    <li>3.6.1 Laboratorio: Implementación de VLAN y Troncalización</li>
+    <li>4.5.1 Laboratorio: Implementar inter-VLAN routing</li>
+    <li>6.4.2 Laboratorio: Implementar EtherChannel</li>
+    <li>7.4.2 Laboratorio: Implementar DHCPv4</li>
+    <li>8.5.1 Laboratorio: Configurar DHCPv6</li>
+    <li>11.6.2 Laboratorio: Configuración de Seguridad en el Switch</li>
+    <li>13.1.11 Laboratorio: Configuración de una red inalámbica</li>
+    <li>15.6.2 Laboratorio: Configure rutas estáticas y predeterminadas en IPv4 e IPv6</li>                                     
+</ul>
+
+</div>
+
+</div>    
+
+</section>
+
+
+<script>
+
+function mostrar(id){
+
+    let contenido = document.getElementById(id);
+
+    if(contenido.style.display === "block"){
+        contenido.style.display = "none";
+    }else{
+        contenido.style.display = "block";
+    }
+
+}
+
+</script>
+
+</body>
+</html>
